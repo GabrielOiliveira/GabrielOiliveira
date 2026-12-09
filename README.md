@@ -37,5 +37,6 @@ Aplicativo web (PWA) para controlar a entrada de convidados em eventos lendo o Q
 ## 🤝 Vamos conversar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrieloiliveira)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:gabrieloiliveira013@gmail.com)
 
 > Parte do código dos meus projetos de portfólio foi desenvolvida com apoio de IA. Eu reviso, testo e sei explicar cada etapa.
