@@ -6,7 +6,7 @@
 
 **Assistente de TI** com foco em **dados e sistemas ERP**. No dia a dia, dou suporte ao **Protheus** (TOTVS) em vários módulos, escrevo **consultas e procedures em SQL Server**, programo em **ADVPL** e crio relatórios no **SmartView** e no **Power BI**.
 
-Também faço a **formação Full Stack** do Projeto Desenvolve (mais de 670 horas de cursos) e uso **Python** para análise de dados e automação.
+Também concluí a **formação Full Stack** do Projeto Desenvolve (1.160 horas de cursos) e uso **Python** para análise de dados e automação.
 
 📍 Itabira, Minas Gerais
 
@@ -14,17 +14,27 @@ Também faço a **formação Full Stack** do Projeto Desenvolve (mais de 670 hor
 
 ## 🛠️ Tecnologias
 
+### 📊 ERP e dados (uso no dia a dia)
+![Protheus](https://img.shields.io/badge/Protheus-TOTVS-0C9ABE?style=flat)
+![ADVPL](https://img.shields.io/badge/ADVPL-1F3A5F?style=flat)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-5C2D91?style=flat)
+![SmartView](https://img.shields.io/badge/SmartView-0C9ABE?style=flat)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+
+### 💻 Desenvolvimento
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+### 🧰 Ferramentas
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-**ERP e dados:** Protheus (vários módulos) · ADVPL · T-SQL · SmartView · Power BI
-**Desenvolvimento:** Python · JavaScript · HTML e CSS · React (em estudo)
+### 🎓 Estudado na formação Full Stack
+Programação orientada a objetos · bancos de dados relacionais e não relacionais · React com TypeScript · desenvolvimento de APIs · frameworks web · testes de software · métodos ágeis e prototipação de interfaces.
 
 ---
 
