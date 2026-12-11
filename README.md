@@ -6,7 +6,7 @@
 
 **Assistente de TI** com foco em **dados e sistemas ERP**. No dia a dia, dou suporte ao **Protheus** (TOTVS) em vários módulos, escrevo **consultas e procedures em SQL Server**, programo em **ADVPL** e crio relatórios no **SmartView** e no **Power BI**.
 
-Também concluí a **formação Full Stack** do Projeto Desenvolve (1.160 horas de cursos) e uso **Python** para análise de dados e automação.
+Também concluí a **formação Full Stack** do Projeto Desenvolve (1.200 horas de cursos) e uso **Python** para análise de dados e automação.
 
 📍 Itabira, Minas Gerais
 
@@ -34,7 +34,20 @@ Também concluí a **formação Full Stack** do Projeto Desenvolve (1.160 horas 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ### 🎓 Estudado na formação Full Stack
-Programação orientada a objetos · bancos de dados relacionais e não relacionais · React com TypeScript · desenvolvimento de APIs · frameworks web · testes de software · métodos ágeis e prototipação de interfaces.
+*Conteúdo do curso (eixo Web), ainda sem uso profissional:*
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
+
+Também vi: programação orientada a objetos · APIs REST · bancos relacionais (modelagem e SQL) · testes de software · métodos ágeis · design e usabilidade de interfaces.
 
 ---
 
