@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="banner-github.png" alt="Gabriel Oliveira — Dados, SQL e ERP Protheus" width="100%">
+</p>
+
 # Olá, eu sou o Gabriel 👋
 
 **Assistente de TI** com foco em **dados e sistemas ERP**. No dia a dia, dou suporte ao **Protheus** (TOTVS) em vários módulos, escrevo **consultas e procedures em SQL Server**, programo em **ADVPL** e crio relatórios no **SmartView** e no **Power BI**.
 
 Também faço a **formação Full Stack** do Projeto Desenvolve (mais de 670 horas de cursos) e uso **Python** para análise de dados e automação.
 
-📍 Itabira, Minas Gerais · 💼 Aberto a oportunidades remotas em **dados, BI e sistemas ERP**
+📍 Itabira, Minas Gerais
 
 ---
 
