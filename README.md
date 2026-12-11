@@ -6,7 +6,7 @@
 
 **Assistente de TI** com foco em **dados e sistemas ERP**. No dia a dia, dou suporte ao **Protheus** (TOTVS) em vários módulos, escrevo **consultas e procedures em SQL Server**, programo em **ADVPL** e crio relatórios no **SmartView** e no **Power BI**.
 
-Também concluí a **formação Full Stack** do Projeto Desenvolve (1.200 horas de cursos) e uso **Python** para análise de dados e automação.
+Também concluí a **formação Full Stack** do Projeto Desenvolve e uso **Python** para análise de dados e automação.
 
 📍 Itabira, Minas Gerais
 
