@@ -36,7 +36,7 @@ Também concluí a **formação Full Stack** do Projeto Desenvolve e uso **Pytho
 
 <img src="https://skillicons.dev/icons?i=react,ts,nextjs,nodejs,express,bootstrap,jquery,mysql,mongodb,firebase,jest,cypress&perline=6" alt="React, TypeScript, Next.js, Node.js, Express, Bootstrap, jQuery, MySQL, MongoDB, Firebase, Jest, Cypress">
 
-Também vi: programação orientada a objetos · APIs REST · modelagem de bancos e SQL · testes de software · métodos ágeis · design e usabilidade de interfaces.
+Também vi: programação orientada a objetos · APIs REST · modelagem de bancos e SQL · desenvolvimento mobile (React Native e Android nativo) · testes de software · métodos ágeis · design e usabilidade de interfaces.
 
 ---
 
